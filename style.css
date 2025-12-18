@@ -1,0 +1,151 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fonte e fundo */
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+
+    /* Imagem de fundo */
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("assets/banner.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+nav a {
+    color: #cfd3d6;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+nav a.active {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+/* Conteúdo principal */
+.hero {
+    flex: 1;
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #d1d5d8;
+    margin-bottom: 30px;
+}
+
+/* Botão */
+.btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1f2428;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #e5e5e5;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #b0b5b9;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 420px;
+    margin: 25px auto 30px;
+    display: block;
+
+    /* Estética */
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+    color: red;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+   .hero h1 {
+        font-size: 1.9rem;   /* antes: 2.2rem */
+    }
+
+    .hero p {
+        font-size: 0.95rem;  /* antes: 1rem */
+        line-height: 1.5;
+    }
+
+    .hero-image {
+        max-width: 90%;
+        margin: 18px auto 22px;
+    }
+}
+
+
